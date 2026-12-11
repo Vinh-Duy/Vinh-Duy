@@ -7,7 +7,7 @@
 Electronic Design Automation · Digital IC Design · Formal Verification
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Vinh-Duy)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/v%C4%A9nh-duy-b%C3%B9i-123b35433/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vĩnh-duy-bùi-123b35433/)
 [![University](https://img.shields.io/badge/University-VNU--UET-164B82?style=flat-square)](https://uet.vnu.edu.vn/)
 
 </div>
